@@ -1,4 +1,10 @@
-## Hi there 👋
+## About Me
+
+Gameplay Programmer with 4+ years of programming experience. Experience in programming gameplay systems, AI, procedural generation and networking.
+
+## Links
+
+LinkedIn: https://www.linkedin.com/in/kiran-wood/
 
 <!--
 **kiranwood/kiranwood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
